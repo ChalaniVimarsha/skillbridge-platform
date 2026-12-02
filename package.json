@@ -1,0 +1,25 @@
+{
+  "name": "skillbridge",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build:vinext": "vinxt build",
+    "deploy": "wrangler deploy",
+    "dev:vinext": "vinext dev",
+    "preview": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^15.5.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "mongoose": "^8.5.2",
+    "lucide-react": "^0.427.0",
+    "vinext": "beta"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
